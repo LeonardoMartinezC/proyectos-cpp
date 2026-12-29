@@ -1,0 +1,3 @@
+101 "Cuaderno grande" 12 5
+102 "Lapiz rojo" 4 5
+103 "Borrador blanco" 8 3
